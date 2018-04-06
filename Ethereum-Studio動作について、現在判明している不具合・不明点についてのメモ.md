@@ -1,19 +1,25 @@
 【調査中】
 
 上部ツールバーの「Run All(またはActive) Contract」を選択して実行しようとすると、下記のエラーが出てコントラクト実行されない。
-> Starting sandbox
-> Could not start sandbox: Sandbox is not available
 
-→Sandboxへの接続が不良？<br>　　
-→Chromeのデベロッパーツールにて、下記のログが出ることを確認
-> OPTIONS http://ethstudio.japaneast.cloudapp.azure.com:8555/sandbox/ net::ERR_CONNECTION_REFUSED
+'''
+Starting sandbox
+Could not start sandbox: Sandbox is not available
+'''
 
+Sandboxへの接続が不良？<br>　　
+Chromeのデベロッパーツールにて、下記のログが出ることを確認
+
+'''
+OPTIONS http://ethstudio.japaneast.cloudapp.azure.com:8555/sandbox/ net::ERR_CONNECTION_REFUSED
+'''
 
 【調査中】
 プロジェクトのREADMEに記載のある
 > gulp test
 を実行すると、下記のエラーが出る（*.solのコンパイルにはうまくいっているようだが。。。）
 
+'''
 root@a4fad00e8409:~/workspace/example-project# gulp test
 [20:45:10] Using gulpfile ~/workspace/example-project/gulpfile.js
 [20:45:10] Starting 'test'...
@@ -69,9 +75,11 @@ TypeError: Cannot read property '0' of undefined
 [20:46:27] Error in plugin 'gulp-mocha'
 Message:
     3 tests failed.
+'''
 
+現在インストールされているパッケージは、下記の通り。package.jsonに記載のあるパッケージは全てインストールできている
 
-→現在インストールされているパッケージは、下記の通り。package.jsonに記載のあるパッケージは全てインストールできている
+'''
 root@a4fad00e8409:~/workspace/example-project# npm list --depth=0
 ethereum-js-sample@1.0.0 /root/workspace/example-project
 +-- async@1.5.2
@@ -85,3 +93,4 @@ ethereum-js-sample@1.0.0 /root/workspace/example-project
 +-- vinyl-source-stream@1.1.2
 +-- watchify@3.11.0
 `-- web3@0.17.0-alpha
+'''
